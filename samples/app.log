@@ -1,0 +1,269 @@
+2026-12-27 13:00:00,985 INFO [orders] Order 5432 created
+2026-12-27 13:00:05,663 ERROR [users] User 644 not found
+2026-12-27 13:01:00,415 INFO [orders] Order 4317 created
+2026-12-27 13:02:00,308 INFO [orders] Order 2511 created
+2026-12-27 13:03:00,735 INFO [orders] Order 7658 created
+2026-12-27 13:04:00,455 INFO [orders] Order 1238 created
+2026-12-27 13:05:00,806 INFO [orders] Order 4073 created
+2026-12-27 13:06:00,715 INFO [orders] Order 3488 created
+2026-12-27 13:07:00,010 INFO [orders] Order 9473 created
+2026-12-27 13:07:05,170 ERROR [users] User 121 not found
+2026-12-27 13:08:00,707 INFO [orders] Order 1234 created
+2026-12-27 13:09:00,017 INFO [orders] Order 3995 created
+2026-12-27 13:10:00,156 INFO [orders] Order 4435 created
+2026-12-27 13:10:09,657 ERROR [reports] Report failed
+Traceback (most recent call last):
+  File "/srv/app/reports.py", line 48, in build
+    total = amount / count
+ZeroDivisionError: division by zero
+2026-12-27 13:11:00,397 INFO [orders] Order 1767 created
+2026-12-27 13:12:00,264 INFO [orders] Order 8629 created
+2026-12-27 13:13:00,178 INFO [orders] Order 6688 created
+2026-12-27 13:14:00,228 INFO [orders] Order 4355 created
+2026-12-27 13:14:05,301 ERROR [users] User 251 not found
+2026-12-27 13:15:00,123 INFO [orders] Order 8948 created
+2026-12-27 13:16:00,024 INFO [orders] Order 3390 created
+2026-12-27 13:17:00,103 INFO [orders] Order 5839 created
+2026-12-27 13:18:00,425 INFO [orders] Order 3590 created
+2026-12-27 13:19:00,266 INFO [orders] Order 2017 created
+2026-12-27 13:20:00,519 INFO [orders] Order 9166 created
+#### log file rotated ####
+2026-12-27 13:21:00,226 INFO [orders] Order 3481 created
+2026-12-27 13:21:05,227 ERROR [users] User 801 not found
+2026-12-27 13:22:00,368 INFO [orders] Order 9003 created
+2026-12-27 13:23:00,025 INFO [orders] Order 7390 created
+2026-12-27 13:24:00,815 INFO [orders] Order 5699 created
+2026-12-27 13:25:00,043 INFO [orders] Order 4383 created
+2026-12-27 13:26:00,528 INFO [orders] Order 6306 created
+2026-12-27 13:27:00,711 INFO [orders] Order 6118 created
+2026-12-27 13:28:00,552 INFO [orders] Order 1398 created
+2026-12-27 13:28:05,140 ERROR [users] User 558 not found
+2026-12-27 13:29:00,057 INFO [orders] Order 4098 created
+2026-12-27 13:30:00,130 INFO [orders] Order 6038 created
+2026-12-27 13:30:55,266 WARNING [auth] Many failed logins from 203.0.113.66
+2026-12-27 13:31:00,371 INFO [orders] Order 8116 created
+2026-12-27 13:31:55,792 WARNING [auth] Many failed logins from 203.0.113.66
+2026-12-27 13:32:00,382 INFO [orders] Order 6877 created
+2026-12-27 13:32:55,093 WARNING [auth] Many failed logins from 203.0.113.66
+2026-12-27 13:33:00,120 INFO [orders] Order 4689 created
+2026-12-27 13:34:00,522 INFO [orders] Order 4539 created
+2026-12-27 13:35:00,530 INFO [orders] Order 3450 created
+2026-12-27 13:35:05,417 ERROR [users] User 600 not found
+2026-12-27 13:35:09,444 ERROR [reports] Report failed
+Traceback (most recent call last):
+  File "/srv/app/reports.py", line 48, in build
+    total = amount / count
+ZeroDivisionError: division by zero
+2026-12-27 13:36:00,950 INFO [orders] Order 2136 created
+2026-12-27 13:37:00,181 INFO [orders] Order 9272 created
+2026-12-27 13:38:00,890 INFO [orders] Order 4789 created
+2026-12-27 13:39:00,535 INFO [orders] Order 3935 created
+2026-12-27 13:40:00,040 INFO [orders] Order 9148 created
+2026-12-27 13:41:00,912 INFO [orders] Order 5155 created
+2026-12-27 13:42:00,899 INFO [orders] Order 2183 created
+2026-12-27 13:42:05,629 ERROR [users] User 954 not found
+2026-12-27 13:43:00,508 INFO [orders] Order 2204 created
+2026-12-27 13:44:00,106 INFO [orders] Order 5266 created
+2026-12-27 13:45:00,473 INFO [orders] Order 8771 created
+2026-12-27 13:46:00,861 INFO [orders] Order 2730 created
+2026-12-27 13:47:00,574 INFO [orders] Order 5631 created
+2026-12-27 13:48:00,272 INFO [orders] Order 5228 created
+2026-12-27 13:49:00,444 INFO [orders] Order 9871 created
+2026-12-27 13:49:05,474 ERROR [users] User 691 not found
+2026-12-27 13:50:00,079 INFO [orders] Order 4655 created
+2026-12-27 13:51:00,320 INFO [orders] Order 8083 created
+2026-12-27 13:52:00,931 INFO [orders] Order 4453 created
+2026-12-27 13:53:00,003 INFO [orders] Order 4113 created
+2026-12-27 13:54:00,644 INFO [orders] Order 1722 created
+2026-12-27 13:55:00,057 INFO [orders] Order 2793 created
+2026-12-27 13:56:00,305 INFO [orders] Order 9883 created
+2026-12-27 13:56:05,204 ERROR [users] User 743 not found
+2026-12-27 13:57:00,548 INFO [orders] Order 5849 created
+2026-12-27 13:58:00,576 INFO [orders] Order 9438 created
+2026-12-27 13:59:00,373 INFO [orders] Order 8097 created
+2026-12-27 14:00:00,390 INFO [orders] Order 9238 created
+2026-12-27 14:00:09,021 ERROR [reports] Report failed
+Traceback (most recent call last):
+  File "/srv/app/reports.py", line 48, in build
+    total = amount / count
+ZeroDivisionError: division by zero
+#### log file rotated ####
+2026-12-27 14:01:00,303 INFO [orders] Order 7494 created
+2026-12-27 14:02:00,959 INFO [orders] Order 3852 created
+2026-12-27 14:03:00,556 INFO [orders] Order 1269 created
+2026-12-27 14:03:05,103 ERROR [users] User 574 not found
+2026-12-27 14:04:00,092 INFO [orders] Order 1590 created
+2026-12-27 14:05:00,849 INFO [orders] Order 5661 created
+2026-12-27 14:05:30,913 ERROR [payments] Gateway timeout for order 3253 after 30s
+2026-12-27 14:05:31,090 ERROR [payments] Gateway timeout for order 5371 after 30s
+2026-12-27 14:05:32,608 ERROR [payments] Gateway timeout for order 1274 after 30s
+2026-12-27 14:05:33,063 ERROR [payments] Gateway timeout for order 8582 after 30s
+2026-12-27 14:05:34,124 ERROR [payments] Gateway timeout for order 8770 after 30s
+2026-12-27 14:05:35,446 ERROR [payments] Gateway timeout for order 3412 after 30s
+2026-12-27 14:05:36,862 ERROR [payments] Gateway timeout for order 8886 after 30s
+2026-12-27 14:05:37,789 ERROR [payments] Gateway timeout for order 8488 after 30s
+2026-12-27 14:05:38,228 ERROR [payments] Gateway timeout for order 5412 after 30s
+2026-12-27 14:05:39,181 ERROR [payments] Gateway timeout for order 6308 after 30s
+2026-12-27 14:05:40,741 ERROR [payments] Gateway timeout for order 6152 after 30s
+2026-12-27 14:05:41,283 ERROR [payments] Gateway timeout for order 7609 after 30s
+2026-12-27 14:05:42,055 ERROR [payments] Gateway timeout for order 8790 after 30s
+2026-12-27 14:05:43,482 ERROR [payments] Gateway timeout for order 3640 after 30s
+2026-12-27 14:05:44,958 ERROR [payments] Gateway timeout for order 3160 after 30s
+2026-12-27 14:05:45,397 ERROR [payments] Gateway timeout for order 9305 after 30s
+2026-12-27 14:05:46,057 ERROR [payments] Gateway timeout for order 3660 after 30s
+2026-12-27 14:05:47,546 ERROR [payments] Gateway timeout for order 1011 after 30s
+2026-12-27 14:05:48,732 ERROR [payments] Gateway timeout for order 8814 after 30s
+2026-12-27 14:05:49,885 ERROR [payments] Gateway timeout for order 3457 after 30s
+2026-12-27 14:06:00,741 INFO [orders] Order 1018 created
+2026-12-27 14:06:30,908 ERROR [payments] Gateway timeout for order 3793 after 30s
+2026-12-27 14:06:31,331 ERROR [payments] Gateway timeout for order 8199 after 30s
+2026-12-27 14:06:32,164 ERROR [payments] Gateway timeout for order 2914 after 30s
+2026-12-27 14:06:33,697 ERROR [payments] Gateway timeout for order 7383 after 30s
+2026-12-27 14:06:34,919 ERROR [payments] Gateway timeout for order 6372 after 30s
+2026-12-27 14:06:35,274 ERROR [payments] Gateway timeout for order 4828 after 30s
+2026-12-27 14:06:36,626 ERROR [payments] Gateway timeout for order 8387 after 30s
+2026-12-27 14:06:37,308 ERROR [payments] Gateway timeout for order 2222 after 30s
+2026-12-27 14:06:38,836 ERROR [payments] Gateway timeout for order 5609 after 30s
+2026-12-27 14:06:39,561 ERROR [payments] Gateway timeout for order 7484 after 30s
+2026-12-27 14:06:40,637 ERROR [payments] Gateway timeout for order 1810 after 30s
+2026-12-27 14:06:41,063 ERROR [payments] Gateway timeout for order 8668 after 30s
+2026-12-27 14:06:42,157 ERROR [payments] Gateway timeout for order 9575 after 30s
+2026-12-27 14:06:43,418 ERROR [payments] Gateway timeout for order 5876 after 30s
+2026-12-27 14:06:44,785 ERROR [payments] Gateway timeout for order 2943 after 30s
+2026-12-27 14:06:45,857 ERROR [payments] Gateway timeout for order 2931 after 30s
+2026-12-27 14:06:46,931 ERROR [payments] Gateway timeout for order 9303 after 30s
+2026-12-27 14:06:47,029 ERROR [payments] Gateway timeout for order 8448 after 30s
+2026-12-27 14:06:48,845 ERROR [payments] Gateway timeout for order 1040 after 30s
+2026-12-27 14:06:49,101 ERROR [payments] Gateway timeout for order 9668 after 30s
+2026-12-27 14:07:00,513 INFO [orders] Order 3648 created
+2026-12-27 14:07:30,361 ERROR [payments] Gateway timeout for order 1684 after 30s
+2026-12-27 14:07:31,741 ERROR [payments] Gateway timeout for order 5481 after 30s
+2026-12-27 14:07:32,586 ERROR [payments] Gateway timeout for order 5309 after 30s
+2026-12-27 14:07:33,798 ERROR [payments] Gateway timeout for order 1848 after 30s
+2026-12-27 14:07:34,715 ERROR [payments] Gateway timeout for order 4472 after 30s
+2026-12-27 14:07:35,658 ERROR [payments] Gateway timeout for order 3183 after 30s
+2026-12-27 14:07:36,544 ERROR [payments] Gateway timeout for order 8189 after 30s
+2026-12-27 14:07:37,263 ERROR [payments] Gateway timeout for order 2280 after 30s
+2026-12-27 14:07:38,114 ERROR [payments] Gateway timeout for order 6741 after 30s
+2026-12-27 14:07:39,790 ERROR [payments] Gateway timeout for order 3815 after 30s
+2026-12-27 14:07:40,111 ERROR [payments] Gateway timeout for order 8825 after 30s
+2026-12-27 14:07:41,327 ERROR [payments] Gateway timeout for order 5969 after 30s
+2026-12-27 14:07:42,868 ERROR [payments] Gateway timeout for order 1020 after 30s
+2026-12-27 14:07:43,434 ERROR [payments] Gateway timeout for order 5030 after 30s
+2026-12-27 14:07:44,464 ERROR [payments] Gateway timeout for order 8804 after 30s
+2026-12-27 14:07:45,869 ERROR [payments] Gateway timeout for order 4710 after 30s
+2026-12-27 14:07:46,435 ERROR [payments] Gateway timeout for order 5238 after 30s
+2026-12-27 14:07:47,778 ERROR [payments] Gateway timeout for order 5567 after 30s
+2026-12-27 14:07:48,175 ERROR [payments] Gateway timeout for order 2932 after 30s
+2026-12-27 14:07:49,518 ERROR [payments] Gateway timeout for order 6694 after 30s
+2026-12-27 14:08:00,474 INFO [orders] Order 7948 created
+2026-12-27 14:08:30,840 ERROR [payments] Gateway timeout for order 5951 after 30s
+2026-12-27 14:08:31,386 ERROR [payments] Gateway timeout for order 4137 after 30s
+2026-12-27 14:08:32,813 ERROR [payments] Gateway timeout for order 3114 after 30s
+2026-12-27 14:08:33,812 ERROR [payments] Gateway timeout for order 7690 after 30s
+2026-12-27 14:08:34,801 ERROR [payments] Gateway timeout for order 4641 after 30s
+2026-12-27 14:08:35,209 ERROR [payments] Gateway timeout for order 9985 after 30s
+2026-12-27 14:08:36,877 ERROR [payments] Gateway timeout for order 6341 after 30s
+2026-12-27 14:08:37,617 ERROR [payments] Gateway timeout for order 3409 after 30s
+2026-12-27 14:08:38,107 ERROR [payments] Gateway timeout for order 2787 after 30s
+2026-12-27 14:08:39,512 ERROR [payments] Gateway timeout for order 1002 after 30s
+2026-12-27 14:08:40,382 ERROR [payments] Gateway timeout for order 3053 after 30s
+2026-12-27 14:08:41,258 ERROR [payments] Gateway timeout for order 4144 after 30s
+2026-12-27 14:08:42,341 ERROR [payments] Gateway timeout for order 3088 after 30s
+2026-12-27 14:08:43,970 ERROR [payments] Gateway timeout for order 9272 after 30s
+2026-12-27 14:08:44,705 ERROR [payments] Gateway timeout for order 7732 after 30s
+2026-12-27 14:08:45,534 ERROR [payments] Gateway timeout for order 3867 after 30s
+2026-12-27 14:08:46,652 ERROR [payments] Gateway timeout for order 4537 after 30s
+2026-12-27 14:08:47,529 ERROR [payments] Gateway timeout for order 7741 after 30s
+2026-12-27 14:08:48,780 ERROR [payments] Gateway timeout for order 7600 after 30s
+2026-12-27 14:08:49,188 ERROR [payments] Gateway timeout for order 5254 after 30s
+2026-12-27 14:09:00,715 INFO [orders] Order 4902 created
+2026-12-27 14:09:30,622 ERROR [payments] Gateway timeout for order 8420 after 30s
+2026-12-27 14:09:31,164 ERROR [payments] Gateway timeout for order 4375 after 30s
+2026-12-27 14:09:32,619 ERROR [payments] Gateway timeout for order 8554 after 30s
+2026-12-27 14:09:33,196 ERROR [payments] Gateway timeout for order 4950 after 30s
+2026-12-27 14:09:34,551 ERROR [payments] Gateway timeout for order 6750 after 30s
+2026-12-27 14:09:35,161 ERROR [payments] Gateway timeout for order 6309 after 30s
+2026-12-27 14:09:36,602 ERROR [payments] Gateway timeout for order 6806 after 30s
+2026-12-27 14:09:37,160 ERROR [payments] Gateway timeout for order 1570 after 30s
+2026-12-27 14:09:38,353 ERROR [payments] Gateway timeout for order 8179 after 30s
+2026-12-27 14:09:39,918 ERROR [payments] Gateway timeout for order 4153 after 30s
+2026-12-27 14:09:40,845 ERROR [payments] Gateway timeout for order 9198 after 30s
+2026-12-27 14:09:41,336 ERROR [payments] Gateway timeout for order 4987 after 30s
+2026-12-27 14:09:42,686 ERROR [payments] Gateway timeout for order 3959 after 30s
+2026-12-27 14:09:43,511 ERROR [payments] Gateway timeout for order 5321 after 30s
+2026-12-27 14:09:44,120 ERROR [payments] Gateway timeout for order 7856 after 30s
+2026-12-27 14:09:45,589 ERROR [payments] Gateway timeout for order 9026 after 30s
+2026-12-27 14:09:46,397 ERROR [payments] Gateway timeout for order 5748 after 30s
+2026-12-27 14:09:47,299 ERROR [payments] Gateway timeout for order 4230 after 30s
+2026-12-27 14:09:48,988 ERROR [payments] Gateway timeout for order 5407 after 30s
+2026-12-27 14:09:49,062 ERROR [payments] Gateway timeout for order 3409 after 30s
+2026-12-27 14:10:00,925 INFO [orders] Order 4172 created
+2026-12-27 14:10:05,505 ERROR [users] User 607 not found
+2026-12-27 14:11:00,174 INFO [orders] Order 2978 created
+2026-12-27 14:12:00,836 INFO [orders] Order 5253 created
+2026-12-27 14:13:00,134 INFO [orders] Order 2122 created
+2026-12-27 14:14:00,879 INFO [orders] Order 3043 created
+2026-12-27 14:15:00,121 INFO [orders] Order 1848 created
+2026-12-27 14:16:00,186 INFO [orders] Order 6333 created
+2026-12-27 14:17:00,893 INFO [orders] Order 5194 created
+2026-12-27 14:17:05,432 ERROR [users] User 478 not found
+2026-12-27 14:18:00,101 INFO [orders] Order 4140 created
+2026-12-27 14:19:00,142 INFO [orders] Order 7893 created
+2026-12-27 14:20:00,568 INFO [orders] Order 1365 created
+2026-12-27 14:21:00,079 INFO [orders] Order 1244 created
+2026-12-27 14:22:00,983 INFO [orders] Order 6169 created
+2026-12-27 14:23:00,847 INFO [orders] Order 3060 created
+2026-12-27 14:24:00,464 INFO [orders] Order 7651 created
+2026-12-27 14:24:05,048 ERROR [users] User 399 not found
+2026-12-27 14:25:00,000 INFO [orders] Order 2625 created
+2026-12-27 14:25:09,630 ERROR [reports] Report failed
+Traceback (most recent call last):
+  File "/srv/app/reports.py", line 48, in build
+    total = amount / count
+ZeroDivisionError: division by zero
+2026-12-27 14:26:00,244 INFO [orders] Order 2203 created
+2026-12-27 14:27:00,748 INFO [orders] Order 1729 created
+2026-12-27 14:28:00,646 INFO [orders] Order 6934 created
+2026-12-27 14:29:00,392 INFO [orders] Order 5209 created
+2026-12-27 14:30:00,852 INFO [orders] Order 7007 created
+2026-12-27 14:31:00,982 INFO [orders] Order 2988 created
+2026-12-27 14:31:05,135 ERROR [users] User 834 not found
+2026-12-27 14:32:00,315 INFO [orders] Order 4372 created
+2026-12-27 14:33:00,425 INFO [orders] Order 1138 created
+2026-12-27 14:34:00,788 INFO [orders] Order 2882 created
+2026-12-27 14:35:00,067 INFO [orders] Order 1834 created
+2026-12-27 14:36:00,574 INFO [orders] Order 1289 created
+2026-12-27 14:37:00,535 INFO [orders] Order 2326 created
+2026-12-27 14:38:00,758 INFO [orders] Order 8609 created
+2026-12-27 14:38:05,571 ERROR [users] User 146 not found
+2026-12-27 14:39:00,902 INFO [orders] Order 4862 created
+2026-12-27 14:40:00,870 INFO [orders] Order 5813 created
+#### log file rotated ####
+2026-12-27 14:41:00,631 INFO [orders] Order 9751 created
+2026-12-27 14:42:00,332 INFO [orders] Order 2796 created
+2026-12-27 14:43:00,194 INFO [orders] Order 9419 created
+2026-12-27 14:44:00,079 INFO [orders] Order 1497 created
+2026-12-27 14:45:00,716 INFO [orders] Order 3997 created
+2026-12-27 14:45:05,678 ERROR [users] User 380 not found
+2026-12-27 14:46:00,509 INFO [orders] Order 4348 created
+2026-12-27 14:47:00,663 INFO [orders] Order 1009 created
+2026-12-27 14:48:00,215 INFO [orders] Order 4317 created
+2026-12-27 14:49:00,499 INFO [orders] Order 6268 created
+2026-12-27 14:50:00,262 INFO [orders] Order 3952 created
+2026-12-27 14:50:09,484 ERROR [reports] Report failed
+Traceback (most recent call last):
+  File "/srv/app/reports.py", line 48, in build
+    total = amount / count
+ZeroDivisionError: division by zero
+2026-12-27 14:51:00,139 INFO [orders] Order 8154 created
+2026-12-27 14:52:00,961 INFO [orders] Order 1741 created
+2026-12-27 14:52:05,829 ERROR [users] User 100 not found
+2026-12-27 14:53:00,269 INFO [orders] Order 4344 created
+2026-12-27 14:54:00,580 INFO [orders] Order 4274 created
+2026-12-27 14:55:00,804 INFO [orders] Order 5308 created
+2026-12-27 14:56:00,201 INFO [orders] Order 1097 created
+2026-12-27 14:57:00,735 INFO [orders] Order 1309 created
+2026-12-27 14:58:00,519 INFO [orders] Order 4669 created
+2026-12-27 14:59:00,677 INFO [orders] Order 6696 created
+2026-12-27 14:59:05,722 ERROR [users] User 730 not found

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Log report: access.log</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --muted: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --series: #257de0; --series-hover: #1b64be;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --muted: #9c9c9c;
+    --grid: #303030; --axis: #474747; --series: #338ced; --series-hover: #6aabf1;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--page); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main { max-width: 1000px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: 26px; line-height: 1.25; margin: 0 0 4px; overflow-wrap: anywhere; }
+h2 { font-size: 17px; margin: 0 0 12px; }
+p { margin: 0; }
+.muted { color: var(--muted); }
+.lead { font-size: 17px; margin: 20px 0; max-width: 70ch; overflow-wrap: anywhere; }
+section, .tiles > div {
+  background: var(--surface); border: 1px solid var(--grid); border-radius: 8px;
+}
+section { padding: 20px; margin-top: 16px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; }
+.tiles > div { padding: 14px 20px; }
+.tiles strong { display: block; font-size: 28px; line-height: 1.2; font-weight: 600; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-weight: 600; font-size: 13px; color: var(--muted); }
+th, td { padding: 7px 16px 7px 0; border-bottom: 1px solid var(--grid); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.time { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.text { overflow-wrap: anywhere; min-width: 220px; width: 100%; }
+code { font: 13px/1.5 ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace; }
+ol { margin: 0; padding-left: 22px; }
+li + li { margin-top: 12px; }
+summary { cursor: pointer; color: var(--muted); margin-top: 8px; }
+svg { display: block; width: 100%; min-width: 640px; height: auto; }
+svg text { font-size: 12px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+svg .value { fill: var(--ink); font-weight: 600; }
+.grid { stroke: var(--grid); } .axis { stroke: var(--axis); }
+.bar path { fill: var(--series); }
+.bar .hit { fill: transparent; }
+.bar .readout { visibility: hidden; fill: var(--ink); font-size: 13px; }
+.bar:hover path, .bar:focus path { fill: var(--series-hover); }
+.bar:hover .readout, .bar:focus .readout { visibility: visible; }
+.bar:focus { outline: none; }
+.bar:focus-visible .hit { stroke: var(--axis); }
+svg:has(.bar:hover) .bar:not(:hover) .readout { visibility: hidden; }
+@media print { section { break-inside: avoid; } details { display: none; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Log report: access.log</h1>
+<p class="muted">2026-12-27 13:00:00 to 2026-12-27 14:59:24 UTC, access format</p>
+<p class="lead">Errors jumped between 2026-12-27 14:05 and 2026-12-27 14:10: 101 errors, up to 21 a minute, compared with 0.2 a minute normally. The main error was <code>POST /api/payments -&gt; 502</code> (100 times).</p>
+<div class="tiles"><div><span class="muted">Entries</span><strong>744</strong></div><div><span class="muted">Errors</span><strong>120</strong></div><div><span class="muted">Error rate</span><strong>16.1%</strong></div><div><span class="muted">Malformed lines</span><strong>3</strong></div></div>
+<section>
+<h2>Errors per 2 minutes</h2>
+<div class="scroll"><svg viewBox="0 0 920 250" role="group" aria-label="Column chart of errors over time">
+<line class="axis" x1="44" x2="912" y1="216.0" y2="216.0"/><text x="36" y="220.0" text-anchor="end">0</text>
+<line class="grid" x1="44" x2="912" y1="173.0" y2="173.0"/><text x="36" y="177.0" text-anchor="end">20</text>
+<line class="grid" x1="44" x2="912" y1="130.0" y2="130.0"/><text x="36" y="134.0" text-anchor="end">40</text>
+<line class="grid" x1="44" x2="912" y1="87.0" y2="87.0"/><text x="36" y="91.0" text-anchor="end">60</text>
+<line class="grid" x1="44" x2="912" y1="44.0" y2="44.0"/><text x="36" y="48.0" text-anchor="end">80</text>
+<text x="51.2" y="236" text-anchor="middle">13:00</text>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 13:00: 1 error"><rect class="hit" x="44.0" y="44" width="14.5" height="172"/><path d="M45.0 216V216.0Q45.0 213.8 47.1 213.8H55.3Q57.5 213.8 57.5 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 13:00: 1 error</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 13:06: 2 errors"><rect class="hit" x="87.4" y="44" width="14.5" height="172"/><path d="M88.4 216V215.7Q88.4 211.7 92.4 211.7H96.9Q100.9 211.7 100.9 215.7V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 13:06: 2 errors</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 13:08: 1 error"><rect class="hit" x="101.9" y="44" width="14.5" height="172"/><path d="M102.9 216V216.0Q102.9 213.8 105.0 213.8H113.2Q115.3 213.8 115.3 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 13:08: 1 error</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 13:10: 1 error"><rect class="hit" x="116.3" y="44" width="14.5" height="172"/><path d="M117.3 216V216.0Q117.3 213.8 119.5 213.8H127.6Q129.8 213.8 129.8 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 13:10: 1 error</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 13:12: 1 error"><rect class="hit" x="130.8" y="44" width="14.5" height="172"/><path d="M131.8 216V216.0Q131.8 213.8 134.0 213.8H142.1Q144.3 213.8 144.3 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 13:12: 1 error</text></g>
+<text x="195.9" y="236" text-anchor="middle">13:20</text>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 13:20: 1 error"><rect class="hit" x="188.7" y="44" width="14.5" height="172"/><path d="M189.7 216V216.0Q189.7 213.8 191.8 213.8H200.0Q202.1 213.8 202.1 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 13:20: 1 error</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 13:24: 1 error"><rect class="hit" x="217.6" y="44" width="14.5" height="172"/><path d="M218.6 216V216.0Q218.6 213.8 220.8 213.8H228.9Q231.1 213.8 231.1 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 13:24: 1 error</text></g>
+<text x="340.6" y="236" text-anchor="middle">13:40</text>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 13:44: 1 error"><rect class="hit" x="362.3" y="44" width="14.5" height="172"/><path d="M363.3 216V216.0Q363.3 213.8 365.4 213.8H373.6Q375.7 213.8 375.7 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 13:44: 1 error</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 13:48: 1 error"><rect class="hit" x="391.2" y="44" width="14.5" height="172"/><path d="M392.2 216V216.0Q392.2 213.8 394.3 213.8H402.5Q404.7 213.8 404.7 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 13:48: 1 error</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 13:52: 1 error"><rect class="hit" x="420.1" y="44" width="14.5" height="172"/><path d="M421.1 216V216.0Q421.1 213.8 423.3 213.8H431.5Q433.6 213.8 433.6 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 13:52: 1 error</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 13:54: 1 error"><rect class="hit" x="434.6" y="44" width="14.5" height="172"/><path d="M435.6 216V216.0Q435.6 213.8 437.7 213.8H445.9Q448.1 213.8 448.1 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 13:54: 1 error</text></g>
+<text x="485.2" y="236" text-anchor="middle">14:00</text>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 14:00: 1 error"><rect class="hit" x="478.0" y="44" width="14.5" height="172"/><path d="M479.0 216V216.0Q479.0 213.8 481.1 213.8H489.3Q491.5 213.8 491.5 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 14:00: 1 error</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 14:04: 20 errors"><rect class="hit" x="506.9" y="44" width="14.5" height="172"/><path d="M507.9 216V177.0Q507.9 173.0 511.9 173.0H516.4Q520.4 173.0 520.4 177.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 14:04: 20 errors</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 14:06: 41 errors"><rect class="hit" x="521.4" y="44" width="14.5" height="172"/><path d="M522.4 216V131.8Q522.4 127.8 526.4 127.8H530.9Q534.9 127.8 534.9 131.8V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 14:06: 41 errors</text></g>
+<text class="value" x="528.6" y="121.8" text-anchor="middle">41</text>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 14:08: 40 errors"><rect class="hit" x="535.9" y="44" width="14.5" height="172"/><path d="M536.9 216V134.0Q536.9 130.0 540.9 130.0H545.3Q549.3 130.0 549.3 134.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 14:08: 40 errors</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 14:16: 1 error"><rect class="hit" x="593.7" y="44" width="14.5" height="172"/><path d="M594.7 216V216.0Q594.7 213.8 596.9 213.8H605.1Q607.2 213.8 607.2 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 14:16: 1 error</text></g>
+<text x="629.9" y="236" text-anchor="middle">14:20</text>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 14:20: 1 error"><rect class="hit" x="622.7" y="44" width="14.5" height="172"/><path d="M623.7 216V216.0Q623.7 213.8 625.8 213.8H634.0Q636.1 213.8 636.1 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 14:20: 1 error</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 14:22: 1 error"><rect class="hit" x="637.1" y="44" width="14.5" height="172"/><path d="M638.1 216V216.0Q638.1 213.8 640.3 213.8H648.5Q650.6 213.8 650.6 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 14:22: 1 error</text></g>
+<text x="774.6" y="236" text-anchor="middle">14:40</text>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 14:42: 1 error"><rect class="hit" x="781.8" y="44" width="14.5" height="172"/><path d="M782.8 216V216.0Q782.8 213.8 784.9 213.8H793.1Q795.3 213.8 795.3 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 14:42: 1 error</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 14:44: 1 error"><rect class="hit" x="796.3" y="44" width="14.5" height="172"/><path d="M797.3 216V216.0Q797.3 213.8 799.4 213.8H807.6Q809.7 213.8 809.7 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 14:44: 1 error</text></g>
+<g class="bar" tabindex="0" role="img" aria-label="2026-12-27 14:56: 1 error"><rect class="hit" x="883.1" y="44" width="14.5" height="172"/><path d="M884.1 216V216.0Q884.1 213.8 886.2 213.8H894.4Q896.5 213.8 896.5 216.0V216Z"/><text class="readout" x="912" y="16" text-anchor="end">2026-12-27 14:56: 1 error</text></g>
+</svg></div>
+<details><summary>Show as a table</summary><div class="scroll"><table>
+<thead><tr><th class="time">Starting at</th><th class="num">Errors</th></tr></thead>
+<tbody>
+<tr><td class="time">2026-12-27 13:00</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 13:06</td><td class="num">2</td></tr>
+<tr><td class="time">2026-12-27 13:08</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 13:10</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 13:12</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 13:20</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 13:24</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 13:44</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 13:48</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 13:52</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 13:54</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 14:00</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 14:04</td><td class="num">20</td></tr>
+<tr><td class="time">2026-12-27 14:06</td><td class="num">41</td></tr>
+<tr><td class="time">2026-12-27 14:08</td><td class="num">40</td></tr>
+<tr><td class="time">2026-12-27 14:16</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 14:20</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 14:22</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 14:42</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 14:44</td><td class="num">1</td></tr>
+<tr><td class="time">2026-12-27 14:56</td><td class="num">1</td></tr>
+</tbody>
+</table></div></details>
+</section>
+<section>
+<h2>What to check</h2>
+<ol>
+<li><strong>Errors increased suddenly</strong> <span class="muted">(101 errors from 2026-12-27 14:05)</span><br>Check what changed just before then: a deployment, a setting or a server.</li>
+<li><strong>The web server could not get an answer from the service behind it</strong> <span class="muted">(100 x status 502)</span><br>Check that the backend service is running, then read its log for the same time.</li>
+<li><strong>The application failed while handling requests</strong> <span class="muted">(20 x status 500)</span><br>Look for a stack trace in the application log at the same time.</li>
+<li><strong>Someone may be guessing passwords</strong> <span class="muted">(203.0.113.66)</span><br>Limit login attempts and check whether any login from there succeeded. Before blocking, make sure it is not your own proxy.</li>
+<li><strong>Someone may be scanning for private files</strong> <span class="muted">(198.51.100.23)</span><br>Make sure files such as .env and .git are not public. Broken links on your own site can look similar.</li>
+</ol>
+<br><p class="muted">These are starting points, not confirmed causes.</p>
+</section>
+<section>
+<h2>Top errors (8 of 8 groups)</h2>
+<div class="scroll"><table>
+<thead><tr><th class="num">Count</th><th class="text">Error</th><th class="time">First seen</th><th class="time">Last seen</th></tr></thead>
+<tbody>
+<tr><td class="num">100</td><td class="text"><code>POST /api/payments -&gt; 502</code></td><td class="time">2026-12-27 14:05:30</td><td class="time">2026-12-27 14:09:49</td></tr>
+<tr><td class="num">6</td><td class="text"><code>GET /products -&gt; 500</code></td><td class="time">2026-12-27 13:00:12</td><td class="time">2026-12-27 14:22:06</td></tr>
+<tr><td class="num">4</td><td class="text"><code>GET / -&gt; 500</code></td><td class="time">2026-12-27 13:09:12</td><td class="time">2026-12-27 14:21:06</td></tr>
+<tr><td class="num">3</td><td class="text"><code>GET /api/orders -&gt; 500</code></td><td class="time">2026-12-27 13:12:00</td><td class="time">2026-12-27 14:45:18</td></tr>
+<tr><td class="num">3</td><td class="text"><code>GET /search -&gt; 500</code><br><code class="muted">e.g. GET /search?q=phone -&gt; 500</code></td><td class="time">2026-12-27 13:07:12</td><td class="time">2026-12-27 14:57:24</td></tr>
+<tr><td class="num">2</td><td class="text"><code>GET /cart -&gt; 500</code></td><td class="time">2026-12-27 13:06:06</td><td class="time">2026-12-27 13:48:06</td></tr>
+<tr><td class="num">1</td><td class="text"><code>GET /api/users/&lt;num&gt; -&gt; 500</code><br><code class="muted">e.g. GET /api/users/12 -&gt; 500</code></td><td class="time">2026-12-27 13:54:12</td><td class="time">2026-12-27 13:54:12</td></tr>
+<tr><td class="num">1</td><td class="text"><code>GET /products/&lt;num&gt; -&gt; 500</code><br><code class="muted">e.g. GET /products/17 -&gt; 500</code></td><td class="time">2026-12-27 14:06:12</td><td class="time">2026-12-27 14:06:12</td></tr>
+</tbody>
+</table></div>
+</section>
+<section>
+<h2>Suspicious IPs (2 of 2)</h2>
+<div class="scroll"><table>
+<thead><tr><th class="time">Address</th><th class="text">Why</th></tr></thead>
+<tbody>
+<tr><td class="time"><code>203.0.113.66</code></td><td class="text">36 failed logins</td></tr>
+<tr><td class="time"><code>198.51.100.23</code></td><td class="text">8 requests for missing pages</td></tr>
+</tbody>
+</table></div>
+</section>
+<section>
+<h2>HTTP status</h2>
+<div class="scroll"><table>
+<thead><tr><th class="text">Status</th><th class="num">Responses</th><th class="num">Share</th></tr></thead>
+<tbody>
+<tr><td class="text">200 OK</td><td class="num">562</td><td class="num">75.5%</td></tr>
+<tr><td class="text">401 Unauthorized</td><td class="num">36</td><td class="num">4.8%</td></tr>
+<tr><td class="text">404 Not Found</td><td class="num">26</td><td class="num">3.5%</td></tr>
+<tr><td class="text">500 Internal Server Error</td><td class="num">20</td><td class="num">2.7%</td></tr>
+<tr><td class="text">502 Bad Gateway</td><td class="num">100</td><td class="num">13.4%</td></tr>
+</tbody>
+</table></div>
+</section>
+<section>
+<h2>Top endpoints (10 of 17)</h2>
+<div class="scroll"><table>
+<thead><tr><th class="text">Endpoint</th><th class="num">Requests</th><th class="num">Failed</th><th class="num">Failed share</th></tr></thead>
+<tbody>
+<tr><td class="text"><code>GET /products</code></td><td class="num">153</td><td class="num">10</td><td class="num">6.5%</td></tr>
+<tr><td class="text"><code>POST /api/payments</code></td><td class="num">100</td><td class="num">100</td><td class="num">100.0%</td></tr>
+<tr><td class="text"><code>GET /search</code></td><td class="num">85</td><td class="num">7</td><td class="num">8.2%</td></tr>
+<tr><td class="text"><code>GET /api/users/12</code></td><td class="num">80</td><td class="num">3</td><td class="num">3.8%</td></tr>
+<tr><td class="text"><code>GET /</code></td><td class="num">78</td><td class="num">7</td><td class="num">9.0%</td></tr>
+<tr><td class="text"><code>GET /api/orders</code></td><td class="num">75</td><td class="num">5</td><td class="num">6.7%</td></tr>
+<tr><td class="text"><code>GET /products/17</code></td><td class="num">75</td><td class="num">3</td><td class="num">4.0%</td></tr>
+<tr><td class="text"><code>GET /cart</code></td><td class="num">54</td><td class="num">3</td><td class="num">5.6%</td></tr>
+<tr><td class="text"><code>POST /login</code></td><td class="num">36</td><td class="num">36</td><td class="num">100.0%</td></tr>
+<tr><td class="text"><code>GET /.env</code></td><td class="num">1</td><td class="num">1</td><td class="num">100.0%</td></tr>
+</tbody>
+</table></div>
+</section>
+<section>
+<h2>Malformed lines (3 of 3)</h2>
+<div class="scroll"><table>
+<thead><tr><th class="num">Line</th><th class="text">Text</th><th class="time">Reason</th></tr></thead>
+<tbody>
+<tr><td class="num">106</td><td class="text"><code>192.0.2.8 - - [27/Dec/2026:13:2</code></td><td class="time">does not match the access log format</td></tr>
+<tr><td class="num">343</td><td class="text"><code>192.0.2.8 - - [27/Dec/2026:13:2</code></td><td class="time">does not match the access log format</td></tr>
+<tr><td class="num">652</td><td class="text"><code>192.0.2.8 - - [27/Dec/2026:13:2</code></td><td class="time">does not match the access log format</td></tr>
+</tbody>
+</table></div>
+</section>
+</main>
+</body>
+</html>
