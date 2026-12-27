@@ -75,6 +75,11 @@ MESSAGE_RULES = [
         "The program was not allowed to use a file or resource",
         "Check the owner and permissions of the file named in the error.",
     ),
+    (
+        re.compile(r"certificate (?:has )?expired|certificate verify failed", re.I),
+        "A security certificate was rejected",
+        "Check the certificate's expiry date, its host name and the server's clock.",
+    ),
 ]
 
 

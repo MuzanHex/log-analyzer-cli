@@ -30,6 +30,8 @@ def test_healthy_log_has_no_hints():
         ("connect ECONNREFUSED 127.0.0.1:5432", "Nothing was listening"),
         ("Request timed out", "too slow to answer"),
         ("open: Permission denied", "not allowed"),
+        ("SSL error: certificate has expired", "certificate was rejected"),
+        ("[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed", "certificate was rejected"),
     ],
 )
 def test_message_hints(message, expected):
